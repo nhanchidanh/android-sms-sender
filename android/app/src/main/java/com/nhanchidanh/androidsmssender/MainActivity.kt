@@ -1,4 +1,4 @@
-package com.androidsmssender
+package com.nhanchidanh.androidsmssender
 
 import android.os.Build
 import android.os.Bundle
